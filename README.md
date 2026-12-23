@@ -55,25 +55,6 @@ prateeksriv1998.github.io/
 └── .nojekyll      # Optional marker for static GitHub Pages hosting
 ```
 
-## Run locally
-
-Clone the repository:
-
-```bash
-git clone https://github.com/prateeksriv1998/prateeksriv1998.github.io.git
-cd prateeksriv1998.github.io
-```
-
-Open `index.html` in your browser.
-
-Alternatively, if Python is installed, start a local server:
-
-```bash
-python -m http.server 8000
-```
-
-Visit [http://localhost:8000](http://localhost:8000).
-
 ## Deployment
 
 The portfolio is designed to be hosted on GitHub Pages.
